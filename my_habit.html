@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Habits | Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="HabitTracker">Habit Tracker</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="my_habit.html" class="active">My Habit</a></li>
+        <li><a href="progress.html">Progress</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <p class="quote">
+        "Success is the sum of small efforts, repeated day in and day out."
+    </p>
+
+    <div class="input-box">
+        <input type="text" class="inp" placeholder="Enter a new Habit (e.g., Drink Water)...">
+        <button class="button2">Add Habit</button>
+    </div>
+
+    <!-- Removed automatically when habit added -->
+    <p class="backp">No habits yet. Start by adding one!</p>
+
+    <div class="habit-list"></div>
+</div>
+
+<footer>
+    <p>© 2026 Habit Tracker. Keep going!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

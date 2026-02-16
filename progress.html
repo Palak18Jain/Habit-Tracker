@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress | Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="HabitTracker">Habit Tracker</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="my_habit.html">My Habit</a></li>
+            <li><a href="progress.html" class="active">Progress</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div class="weekly-progress-container">
+            <h3>Last 7 Days</h3>
+
+            <div class="table-responsive">
+                <table id="progress-table"></table>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Habits</h3>
+                <p id="total-habits">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Streak</h3>
+                <p id="total-streak">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completion</h3>
+                <p id="completion-rate">0</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>© 2026 Habit Tracker. Keep going!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
